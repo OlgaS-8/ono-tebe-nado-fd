@@ -215,3 +215,28 @@
 }
 
 /*Footer*/
+.footer{
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  font-weight: 400;
+  padding-inline: 50px;
+  margin-top: 180px;
+  margin-bottom: 90px;
+}
+
+.footer-menu{
+  list-style: none;
+  text-align: center;
+}
+
+.footer-social-link {
+  display: flex;
+  justify-content: space-between;
+  width: 240px;
+}
+
+.social-link-image{
+  height: 48px;
+  width: 48px;
+}
