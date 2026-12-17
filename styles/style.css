@@ -167,7 +167,7 @@
 .lots-item-article {
   display: flex;
   height: 100%;
-  flex-direction: column;          /* Выстраиваем элементы вертикально */
+  flex-direction: column;          
   justify-content: space-between; 
 }
 
@@ -177,6 +177,41 @@
 }
 
 /*Section About*/
+.about{
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  margin-top: 135px;
+}
+
 .about-logo{
   background-color: black;
+  height: 240px;
+  width: 240px;
+  border-radius: 50%;
+  justify-self: center;
+  margin-left: 15px;
 }
+
+.about-logo-image{
+  height: 114px;
+  width: 148px;
+  margin-left: 46px;
+  margin-top: 63px;
+}
+
+.about-title {
+  font-weight: 700;
+  font-size: 40px;
+  text-transform: uppercase;
+  margin-block: 100px;
+  margin-left: 15px;
+}
+
+.about-description-text {
+  font-size: 20px;
+  line-height: 24px;
+  margin-top: 20px;
+  margin-left: 15px;
+}
+
+/*Footer*/
