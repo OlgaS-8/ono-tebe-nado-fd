@@ -105,6 +105,78 @@
   border: 1px solid white; 
 }
 
+/*Section Lots*/
+.lots{
+  padding: 55px 22px 20px;
+}
+
+.lots-header{
+  margin: 35px 0 30px 40px;
+  font-weight: 700;
+  font-size: 40px;
+  text-transform: uppercase;
+}
+.lots-list {
+  list-style: none;
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  color: white;
+  padding-bottom: 30px;
+}
+
+.lots-item-link{
+  background-color: rgb(0 0 0 / 0.5);
+  text-decoration: none;
+  display: block;
+  height: 100%;
+}
+
+.lots-item-header {
+  font-weight: 700;
+  font-size: 22px;
+  text-transform: uppercase;
+  text-decoration: underline;
+  padding: 45px 40px 40px;
+  line-height: 120%;
+  
+}
+
+.lots-item-description {
+  padding: 0 40px 40px;
+  font-size: 20px;
+  line-height: 120%;
+}
+
+.lots-item {
+  background-position: center;
+}
+
+.lot-01 {
+  background-image: url(../images/card-lot-01.jpg);
+}
+
+.lot-02 {
+  background-image: url(../images/card-lot-02.jpg);
+}
+
+.lot-03 {
+  background-image: url(../images/card-lot-03.jpg);
+}
+
+.lots-item-article {
+  display: flex;
+  height: 100%;
+  flex-direction: column;          /* Выстраиваем элементы вертикально */
+  justify-content: space-between; 
+}
+
+.lots-see-more {
+  font-size: 20px;
+  margin-left: 40px;
+}
+
+/*Section About*/
 .about-logo{
   background-color: black;
 }
