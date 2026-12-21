@@ -28,7 +28,7 @@
 
 .address{
   height: 105px;
-  width: 240px; 
+  width: 240px;
   justify-self: end;
   margin-right: 20px;
   font-style: normal;
@@ -152,15 +152,15 @@
   background-position: center;
 }
 
-.lot-01 {
+.lot-anderson {
   background-image: url(../images/card-lot-01.jpg);
 }
 
-.lot-02 {
+.lot-djoys {
   background-image: url(../images/card-lot-02.jpg);
 }
 
-.lot-03 {
+.lot-kandinsky {
   background-image: url(../images/card-lot-03.jpg);
 }
 
