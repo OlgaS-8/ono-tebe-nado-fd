@@ -16,9 +16,13 @@
   list-style-type: circle;
 }
 
-/*Стиль для пункта меню без маркера*/
-.none-marker {
+/*Стиль для активного пунтка меню*/
+.activ-header-menu-item {
   list-style-type: none;
+}
+
+.activ-menu-link {
+  text-decoration: none;
 }
 
 .header-logo-image {
@@ -27,8 +31,8 @@
 }
 
 .address {
-  height: 105px;
-  width: 240px;
+  height: 100%;  
+  width: 100%;
   justify-self: end;
   font-style: normal;
   line-height: 25px;
@@ -36,25 +40,36 @@
 
 .address-header {
   margin-right: 20px;
+  max-width: 240px;
 }
 
 /*Section cover*/
 
 .cover {
   background-image: url(../images/cover.jpg);
+  color: white;
+  min-height: 757px;
+  text-transform: uppercase;
+  margin-bottom: 90px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  z-index: 0;
+}
+
+.image-background {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  color: white;
-  height: 757px;
-  text-transform: uppercase;
-  margin-bottom: 90px;
 }
 
 .overlay {
   height: 100%;
-  background-color: rgb(0 0 0 / 0.5);
-  position: relative;
+  background-color: rgb(0 0 0 / 0.6);
+  position: absolute;
+  width: 100%;
+  z-index: -1;
 }
 
 .cover-title {
@@ -62,11 +77,11 @@
   font-size: 100px;
   letter-spacing: 30%;
   display: grid;
-  grid-template-columns: 1fr;
-  grid-template-rows: 300px 135px 1fr;
+  grid-template-rows: repeat(3, 1fr);
   height: 100%;
   margin-left: 50px;
   margin-right: 20px;
+  margin-bottom: 85px;
 }
 
 .cover-title-word-left {
@@ -83,13 +98,12 @@
 }
 
 .description {
-  position: absolute;
   padding-inline: 50px;
-  bottom: 50px;
+  margin-bottom: 50px;
   width: 100%;
-  height: 51px;
   display: flex;
   justify-content: space-between;
+  justify-self: flex-end;
 }
 
 .description-text {
@@ -131,11 +145,8 @@
   padding-bottom: 30px;
 }
 
-.lots-item-link {
-  background-color: rgb(0 0 0 / 0.5);
+.lots-item-link {  
   text-decoration: none;
-  display: block;
-  height: 100%;
 }
 
 .lots-item-header {
@@ -154,9 +165,12 @@
 }
 
 .lots-item {
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  z-index: 0;
 }
 
 .lot-anderson {
@@ -169,13 +183,6 @@
 
 .lot-kandinsky {
   background-image: url(../images/card-lot-03.jpg);
-}
-
-.lots-item-article {
-  display: flex;
-  height: 100%;
-  flex-direction: column;
-  justify-content: space-between;
 }
 
 .lots-see-more {
@@ -230,6 +237,10 @@
   margin-bottom: 90px;
 }
 
+.footer-address {
+  max-width: 243px;
+}
+
 .footer-menu {
   list-style: none;
   text-align: center;
@@ -238,10 +249,14 @@
 .footer-social-link {
   display: flex;
   justify-content: space-between;
-  width: 240px;
+  max-width: 240px;
+  width: 100%;
+  list-style: none;
 }
 
 .social-link-image {
-  height: 48px;
-  width: 48px;
+  max-height: 48px;
+  height: 100%;
+  max-width: 48px;
+  width: 100%;
 }

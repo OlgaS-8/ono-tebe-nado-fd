@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Информацио об аукционе вещей" />
     <title>Оно тебе надо — аукцион вещей, в которые никто не верил</title>
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/global.css" />
@@ -11,19 +12,21 @@
   </head>
   <body>
     <header class="header">
-      <nav class="header-menu">
-        <li class="none-marker">
-          <a href="#">главная</a>
-        </li>
-        <li >
-          <a href="#">посмотреть лоты</a>
-        </li>
-        <li>
-          <a href="#">об аукционе</a>
-        </li>
+      <nav>
+        <ul class="header-menu">
+          <li class="activ-header-menu-item">
+            <a href="#" class="activ-menu-link">главная</a>
+          </li>
+          <li >
+            <a href="#">посмотреть лоты</a>
+          </li>
+          <li>
+            <a href="#">об аукционе</a>
+          </li>
+        </ul>        
       </nav>
       <a>
-        <img src="./images/logo-black.svg" class="header-logo-image"/>
+        <img src="./images/logo-black.svg" class="header-logo-image" alt="логотип"/>
       </a>
       <address class="address address-header">
         <a href="tel:+99995555555">+9 999 555 5555</a>
@@ -32,21 +35,20 @@
       </address>
     </header> 
     <main>
-      <section class="cover">
-        <div class="overlay">
-          <h1 class="cover-title">
-            <span class="cover-title-word-left">Оно</span>
-            <span class="cover-title-word-center">тебе</span>
-            <span class="cover-title-word-right">надо</span>
-          </h1>
-          <div class="description">
-            <p class="description-text description-word">
-              Аукцион вещей, в которые никто не верил
-            </p>
-            <button class="description-text description-button">
-              сделать ставку
-            </button>
-          </div>
+      <section class="cover image-background">
+        <div class="overlay"></div>
+        <h1 class="cover-title">
+          <span class="cover-title-word-left">Оно</span>
+          <span class="cover-title-word-center">тебе</span>
+          <span class="cover-title-word-right">надо</span>
+        </h1>
+        <div class="description">
+          <p class="description-text description-word">
+            Аукцион вещей, в которые никто не верил
+          </p>
+          <button class="description-text description-button" type="button">
+            сделать ставку
+          </button>
         </div> 
       </section>
       <section class="lots">
@@ -54,9 +56,10 @@
           Лоты
         </h2>
         <ul class="lots-list">
-          <li class="lots-item lot-anderson">
+          <li>
             <a class="lots-item-link" href="#">
-              <article class="lots-item-article">               
+              <article class="lots-item image-background lot-anderson">  
+                <div class="overlay"></div>             
                 <h3 class="lots-item-header">
                   Фильм режиссёра, который бросил киношколу
                 </h3>
@@ -68,9 +71,10 @@
            
           </li>
 
-          <li class="lots-item lot-djoys">
+          <li>
             <a class="lots-item-link" href="#">
-              <article class="lots-item-article">
+              <article class="lots-item image-background lot-djoys">
+                <div class="overlay"></div>
                 <h3 class="lots-item-header">
                   Книга, где описан один скучный день из жизни рекламного агента
                 </h3>
@@ -81,9 +85,10 @@
             </a>            
           </li>
 
-          <li class="lots-item lot-kandinsky">
+          <li>
             <a class="lots-item-link" href="#">
-              <article class="lots-item-article">
+              <article class="lots-item image-background lot-kandinsky">
+                <div class="overlay"></div>
                 <h3 class="lots-item-header">
                   Картина, которую повторит даже 5-летний сын маминой подруги
                 </h3>
@@ -101,7 +106,7 @@
 
       <section class="about">
         <div class="about-logo">
-          <img class="about-logo-image" src="./images/logo-white.svg"/>
+          <img class="about-logo-image" src="./images/logo-white.svg" alt="логотип"/>
         </div>
         <div>
           <h2 class="about-title">
@@ -121,37 +126,41 @@
       </section>
     </main>
     <footer class="footer">
-      <address class="address">
+      <address class="address footer-address">
         <a href="tel:+99995555555">+9 999 555 5555</a>
         <a href="mailto:info@sobaka.ge">info@sobaka.ge</a>
         <p>наб. Принсенграхт 263- 265, Амстердам</p>
       </address>
-      <nav class="menu footer-menu">
-        <li>
-          <a href="#">главная</a>
-        </li>
-        <li >
-          <a href="#">посмотреть лоты</a>
-        </li>
-        <li>
-          <a href="#">об аукционе</a>
-        </li>
+      <nav>
+        <ul class="menu footer-menu">
+          <li>
+            <a href="#" class="activ-menu-link">главная</a>
+          </li>
+          <li >
+            <a href="#">посмотреть лоты</a>
+          </li>
+          <li>
+            <a href="#">об аукционе</a>
+          </li>
+        </ul>        
       </nav>
-      <div class="footer-social-link">
-        <a href="#">
-          <img src="./images/yt.svg" class="social-link-image"/>
-        </a>
-                
-        
-          <a href="#">
-            <img src="./images/vk.svg" class="social-link-image"/>
+      <ul class="footer-social-link">
+        <li>
+          <a href="#" target="_blank">
+            <img src="./images/yt.svg" class="social-link-image" alt="ссылка на ютуб канал"/>
+          </a>               
+        </li>
+        <li>
+          <a href="#" target="_blank">
+            <img src="./images/vk.svg" class="social-link-image" alt="ссылка на группу вконтакте"/>
           </a>
-        
-          <a href="#">
-            <img src="./images/pinterest.svg" class="social-link-image"/>
-          </a>
-        
-        </div>
+        </li>
+        <li>
+          <a href="#" target="_blank">
+            <img src="./images/pinterest.svg" class="social-link-image" alt="ссылка на подборку в принтерест"/>
+          </a>        
+        </li>
+      </ul>
     </footer>
   </body>
 </html>
